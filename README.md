@@ -17,15 +17,14 @@
 
 ### About
 
-I study Management of Communication and Information Technology at AUC, after a year in electronics and communications engineering. I like the layer under the app: indexes, hash tables, engines. I have also managed a team building a medical app and taught A Level computer science and O Level physics. I am looking for an internship.
+I study Management of Communication and Information Technology at AUC, after a year in electronics and communications engineering. I like the layer under the app: indexes, hash tables, engines. I co-founded a medical app and managed its team, and I have taught A Level computer science and O Level physics.
 
 ```cpp
 struct Ali {
     std::string based = "Cairo, Egypt";
     std::string study = "MICT at The American University in Cairo";
     std::vector<std::string> builtWith = {"C++", "Qt", "SQL", "Python"};
-
-    bool openToInternships() const { return true; }
+    std::string building = "Urchin, a quantitative research platform";
 };
 ```
 
