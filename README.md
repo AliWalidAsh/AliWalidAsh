@@ -114,7 +114,7 @@ A spell checker for Egyptian Arabic typed in Latin letters and numbers, which ha
 <tr>
 <td width="33%" valign="top">
 
-**Is3ifny** (not launched)<br/>
+**Is3ifny**<br/>
 Co-founder and project manager. An app for paid consultations with doctors by chat, voice or video. I led a team of four to a testing build.
 
 </td>
